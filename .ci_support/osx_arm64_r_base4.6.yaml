@@ -1,11 +1,13 @@
+MACOSX_SDK_VERSION:
+- '11.0'
 c_compiler:
-- gcc
+- clang
 c_compiler_version:
-- '15'
+- '22'
 c_stdlib:
-- sysroot
+- macosx_deployment_target
 c_stdlib_version:
-- '2.17'
+- '11.0'
 channel_sources:
 - conda-forge
 channel_targets:
@@ -13,17 +15,17 @@ channel_targets:
 cran_mirror:
 - https://cloud.r-project.org
 cxx_compiler:
-- gxx
+- clangxx
 cxx_compiler_version:
-- '15'
-docker_image:
-- quay.io/condaforge/linux-anvil-x86_64:alma10
+- '22'
 geos:
 - 3.14.1
 libgdal:
 - '3.13'
 libgdal_core:
 - '3.13'
+macos_machine:
+- arm64-apple-darwin20.0.0
 pin_run_as_build:
   r-base:
     min_pin: x.x
@@ -31,9 +33,9 @@ pin_run_as_build:
 proj:
 - '9.9'
 r_base:
-- '4.4'
+- '4.6'
 target_platform:
-- linux-64
+- osx-arm64
 zip_keys:
 - - c_compiler_version
   - cxx_compiler_version
